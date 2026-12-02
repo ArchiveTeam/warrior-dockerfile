@@ -1,6 +1,6 @@
 FROM atdr.meo.ws/archiveteam/grab-base
 
-LABEL version="20261126.02"
+LABEL version="20261202.01"
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends bash \
