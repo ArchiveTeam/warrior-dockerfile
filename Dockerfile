@@ -1,6 +1,6 @@
-FROM atdr.meo.ws/archiveteam/grab-base
+FROM atdr.meo.ws/archiveteam/grab-base:nss
 
-LABEL version="20261203.01"
+LABEL version="20261204.01"
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends bash \
